@@ -25,4 +25,4 @@ latest_posts:
 
 I am an MS student in Computer Science at UC Davis, advised by [Prof. Iman Soltani](https://lara-soltani.com/people/iman-soltani) at the [Laboratory for AI, Robotics, and Automation (LARA)](https://lara-soltani.com/). I received my Honours Bachelor of Science in Computer Science and Mathematics from the University of Toronto in 2025, graduating with Distinction.
 
-My research focuses on developing machine learning methods for perception and spatial reconstruction problems. I am broadly interested in applied AI/ML, particularly in building algorithms that can reason about structure and uncertainty from real-world sensor data.
+My research sits at the intersection of SLAM, spatial registration/reconstruction tasks, and mobile robotics. I develop machine learning methods for reconstructing and registering structure from sensor data. I'm interested in developing machine learning methods for spatial registration and reconstruction from noisy, partial sensor data, as well as in mobile robotics problems like obstacle avoidance and path planning for autonomous navigation.
