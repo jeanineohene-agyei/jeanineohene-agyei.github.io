@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: MS Student | <a href='https://www.ucdavis.edu/'>University of California, Davis</a>.
+subtitle: PhD Student | <a href='https://www.ucdavis.edu/'>University of California, Davis</a>.
 
 profile:
   align: right
@@ -23,6 +23,6 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am an MS student in Computer Science at UC Davis, advised by [Prof. Iman Soltani](https://lara-soltani.com/people/iman-soltani) at the [Laboratory for AI, Robotics, and Automation (LARA)](https://lara-soltani.com/). I received my Honours Bachelor of Science in Computer Science and Mathematics from the University of Toronto in 2025, graduating with Distinction.
+I am a PhD student in Computer Science at UC Davis, advised by [Prof. Iman Soltani](https://lara-soltani.com/people/iman-soltani) at the [Laboratory for AI, Robotics, and Automation (LARA)](https://lara-soltani.com/). I received my Honours Bachelor of Science in Computer Science and Mathematics from the University of Toronto in 2025, graduating with Distinction.
 
-My research sits at the intersection of SLAM, spatial registration/reconstruction tasks, and mobile robotics. I'm interested in developing machine learning methods for spatial registration and reconstruction from noisy, partial sensor data, as well as in mobile robotics problems like obstacle avoidance and path planning for autonomous navigation.
+My research focuses on 3D perception and reconstruction from noisy and incomplete sensor data. I am interested in developing methods that capture the overall structure of a scene while accurately reconstructing local details. I am also interested in active sensing and how robots can use their observations to guide where and what to sense next.
